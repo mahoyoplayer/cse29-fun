@@ -1,6 +1,6 @@
 I like doing long-distance running for exercise.
 
-[Leetcode profile](https://leetcode.com/u/ryankento/)
+[Leetcode profile (link)](https://leetcode.com/u/ryankento/)
 
 ### LC 4122 Solution
 

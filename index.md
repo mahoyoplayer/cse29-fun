@@ -2,11 +2,6 @@ I like doing long-distance running for exercise.
 
 [Leetcode profile](https://leetcode.com/u/ryankento/)
 
----
-runtime: shiny
-output: html_document
----
-
 ### LC 4122 Solution
 
 ```{r echo = FALSE}

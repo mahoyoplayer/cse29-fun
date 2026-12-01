@@ -1,4 +1,4 @@
-I love Star Wars! *lightsaber whoooshes*
+I like doing long-distance running for exercise.
 
 [Leetcode profile](https://leetcode.com/u/ryankento/)
 
